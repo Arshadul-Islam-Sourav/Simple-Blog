@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin",
+      "phone": "1234567890"
+    },
+    {
+      "id": 2,
+      "name": "Regular User",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user",
+      "phone": "9876543210"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with Next.js",
+      "content": "Next.js is a React framework for building server-side rendered applications. It provides features like file-based routing, API routes, and more.",
+      "authorId": 1,
+      "likes": [1, 2],
+      "dislikes": [],
+      "status": "published",
+      "createdAt": "2023-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Introduction to JSON Server",
+      "content": "JSON Server is a simple tool to create mock REST APIs. It's perfect for prototyping and front-end development.",
+      "authorId": 2,
+      "likes": [1],
+      "dislikes": [],
+      "status": "published",
+      "createdAt": "2023-01-02T00:00:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "content": "Great post! Very informative.",
+      "authorId": 2,
+      "postId": 1,
+      "status": "published",
+      "createdAt": "2023-01-01T01:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "content": "Thanks for sharing this information.",
+      "authorId": 1,
+      "postId": 2,
+      "status": "published",
+      "createdAt": "2023-01-02T01:00:00.000Z"
+    }
+  ]
+}
